@@ -1,0 +1,3 @@
+# Background and Overview
+
+SwipeX is designed to help students who have issues using up all their meal swipes (or meal points) before they expire. SwipeX is a platform that provides meal swipe exchanges and communication services with users who are looking to enjoy food in the college cafeterias. Our platform would provide real-time exchange services with prices depending on supply and demand. Once the seller and buyer reach agreement on the trade, we also provide messaging platform and google map api services for meetups in users’ favors. 
