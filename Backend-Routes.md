@@ -35,4 +35,4 @@
 ### `comments`
 * `GET` `/api/comments` -returns a list of comments, temp route for testing
 * `GET` `/api/comments/:id` -returns a comment by comment id
-* `POST` `/api/comments` -create a new conversation 
+* `POST` `/api/comments` -create a new conversation, upon successful save, added to conversation subobject of comments
