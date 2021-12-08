@@ -15,6 +15,7 @@
 ### `sellposts`
 * `GET` `/api/sellposts` -return a list of sellposts
 * `GET` `/api/sellposts/:id` -returns a sellpost by sellpost id
+* `GET` `/api/sellposts/user/:user_id` -returns all sell posts created by the user
 * `POST` `/api/sellposts` -creates a sellpost
 * `PATCH` `/api/sellposts/:id` -edits a sellpost
 * `DELETE` `/api/sellposts/:id` -removes a sellpost
