@@ -29,6 +29,10 @@
 * `GET` `/api/conversations` -returns a list of conversations, temp route for testing
 * `GET` `/api/conversations/:id` -returns a conversation by conversation id
 * `GET` `/api/conversations/user/:user_id` -returns a list of conversations of specific user by user_id
+* `GET` `/api/conversations/:id` -returns a conversation by conversation id
+* `GET` `/api/conversations/user/:user_id` -returns a list of conversations of specific user by user_id
+* `GET` `/api/conversations/user/:user_id/deal` -returns a list of conversations of specific user by user_id that a deal was made
+* `GET` `/api/conversations/user/:user_id/nodeal` -returns a list of conversations of specific user by user_id that no deal was made
 * `POST` `/api/conversations` -create a new conversation 
 * `DELETE` `/api/conversations/:id` -removes a conversation
 
