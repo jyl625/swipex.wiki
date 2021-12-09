@@ -23,6 +23,7 @@
 ### `exchanges`
 * `GET` `/api/exchanges` -returns a list of exchanges
 * `GET` `/api/exchanges/:id` -returns a exchange by exchange id
+* `GET` `/api/exchanges/cafe/:cafe_id` -returns exchanges of sellpost in a specific cafe
 * `POST` `/api/exchanges` -creates a exchange, upon successful save, change the corresponding sellpost open to false
 
 ### `conversations`
